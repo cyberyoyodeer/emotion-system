@@ -15,7 +15,7 @@
 
 ```bash
 cd 你的AI项目/skills/
-git clone https://github.com/用户名/emotion-system.git
+git clone https://github.com/cyberyoyodeer/emotion-system.git
 ```
 
 ### 方式二：下载 ZIP
