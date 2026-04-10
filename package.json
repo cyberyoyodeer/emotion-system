@@ -1,0 +1,7 @@
+{
+  "name": "emotion-system",
+  "version": "1.0.0",
+  "description": "情绪系统模块，让 AI 能够感知和表达情绪",
+  "author": "yoyodeer",
+  "license": "MIT"
+}
